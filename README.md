@@ -50,7 +50,7 @@ A modern, full-stack reminder application that delivers smart reminders via auto
 
 1. **Clone the repository:**
 ```bash
-git clone [<repository-url>](https://github.com/ExCoder999/CallMeReminder.git)
+git clone https://github.com/ExCoder999/CallMeReminder.git
 cd CallMeReminder
 ```
 
